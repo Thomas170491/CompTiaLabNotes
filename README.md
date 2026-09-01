@@ -12,6 +12,17 @@ A multi-source SOC/DFIR investigation correlating Wazuh alerts, Windows events, 
 
 **Key evidence:** Wazuh Rules `60112` and `92653`, Windows Event IDs `4719` and `4648`, Logon Types `10` and `2`, OPNsense traffic and an HTTP credential-bearing packet capture.
 
+
+## Start Here — SOC / DFIR Highlights
+
+| Lab | Why it matters |
+|---|---|
+| 🔥 [DC10 Audit Tampering Investigation](./06-audit-tampering-investigation/) | Multi-source Wazuh investigation, Windows events, RDP, firewall and PCAP correlation |
+| 🔥 [SQL Injection Exploitation & Detection](./13-sqli-exploitation-detection/) | Attack reconstruction from Apache logs after database enumeration and credential-hash exposure |
+| 🔥 [Digital Forensics Investigation](./07-digital-forensics-investigation/) | Hidden partitions, deleted NTFS recovery and FAT file carving |
+| ⭐ [Network Traffic Investigation](./01-network-traffic-investigation/) | Wireshark DNS/HTTP analysis and TCP/HTTP stream reconstruction |
+| ⭐ [Credentialed Vulnerability Scanning](./17-vulnerability-scanning/) | Greenbone/GVM authenticated scanning, CVE/CVSS and remediation workflow |
+
 ## Lab Index
 
 | # | Lab | Focus | Principal tools | Status |
@@ -33,6 +44,7 @@ A multi-source SOC/DFIR investigation correlating Wazuh alerts, Windows events, 
 | 15 | [Hyper-V Virtualization and Network Isolation](./15-hyper-v-virtualization-security/) | VM deployment, virtual switching and isolation | Hyper-V, PowerShell | Complete |
 | 16 | [Group Policy Configuration and Validation](./16-group-policy-security/) | OU/GPO configuration, scripts and effective-policy validation | Group Policy, `gpresult`, RSOP | Complete - 10/10 lab |
 | 17 | [Credentialed Vulnerability Scanning](./17-vulnerability-scanning/) | Authenticated vulnerability assessment and CVE/CVSS analysis | Greenbone/GVM, MITRE, NVD | Complete |
+
 
 ## Skills Demonstrated
 
