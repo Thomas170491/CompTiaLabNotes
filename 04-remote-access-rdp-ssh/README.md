@@ -1,36 +1,51 @@
-# Placeholder README — final report and sanitized evidence will be added before publication.
+# RDP and SSH Remote Access
 
+## Summary
 
-# Remote Access: RDP and SSH
+This lab configured and validated two common remote-administration protocols: Windows Remote Desktop for graphical administration and SSH for encrypted command-line access from Windows to Kali Linux.
 
-## Area
+**Outcome:** Successful cross-platform remote-access validation with a security review of authentication, encryption, host verification and network exposure.
 
-Infrastructure Security
+## Protocol Comparison
 
-## Why this lab matters
+| Protocol | Port | Use case | Primary security concern |
+|---|---:|---|---|
+| RDP | TCP `3389` | Graphical Windows administration | Brute force, stolen credentials and broad network exposure |
+| SSH | TCP `22` | Encrypted command-line administration | Weak passwords, unmanaged keys and ignored host-key warnings |
 
-Shows understanding of remote access security across Windows and Linux environments.
+## Method
 
-## Tools and Concepts
+1. Enabled Remote Desktop on the Windows target.
+2. Verified addressing with `ipconfig`.
+3. Connected with `mstsc` and authenticated using Windows credentials.
+4. Verified and started the SSH service on Kali Linux.
+5. Identified the Kali address with `ip a`.
+6. Connected from Windows using `ssh username@IP-address`.
+7. Confirmed command-line administration without a graphical dependency.
 
-RDP, SSH, Windows/Linux administration
+## Security Analysis
+
+RDP and SSH are legitimate administrative services but become high-value attack surfaces when exposed too broadly. RDP is frequently targeted through credential attacks. SSH encrypts the session, but users must validate host keys to reduce spoofing and on-path risks.
+
+## Recommended Controls
+
+- Restrict access with firewall rules, VPNs and network segmentation.
+- Never expose RDP directly to untrusted networks.
+- Require MFA or privileged-access controls where supported.
+- Prefer SSH keys over reusable passwords.
+- Disable password-based SSH authentication when operationally feasible.
+- Monitor failed logons, unusual access times and new source systems.
+- Apply least privilege to remote-administration accounts.
 
 ## Skills Demonstrated
 
-Remote administration, secure access concepts, service exposure awareness
+- Windows RDP configuration and use.
+- Linux SSH service validation.
+- Cross-platform remote administration.
+- Remote-access risk assessment.
+- Network-exposure and authentication-control review.
 
-## Portfolio Summary
+## Full Report
 
-This lab demonstrates practical cybersecurity analysis in a controlled training environment. The final report should focus on objective, evidence, findings, security impact, and remediation or lessons learned.
+[Download the complete report](./report.pdf)
 
-## Suggested Files
-
-```text
-README.md
-report.pdf
-screenshots/
-```
-
-## Report Status
-
-Add the sanitized PDF report here before publishing.
