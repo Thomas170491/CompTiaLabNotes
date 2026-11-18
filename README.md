@@ -32,7 +32,7 @@ A multi-source SOC/DFIR investigation correlating Wazuh alerts, Windows events, 
 | 03 | [EFS Data Recovery Agent](./03-efs-data-recovery-agent/) | Encryption recovery and key-loss validation | EFS, `cipher`, Local Security Policy | Complete |
 | 04 | [RDP and SSH Remote Access](./04-remote-access-rdp-ssh/) | Secure remote administration | RDP, SSH | Complete |
 | 05 | [Windows Container Security](./05-container-security/) | Container lifecycle, identity, networking and persistence | Docker, PowerShell | Complete |
-| 06 | [DC10 Audit Tampering Investigation](./06-audit-tampering-investigation/) | Alert triage, correlation and attack reconstruction | Wazuh, Windows logs, Wireshark, OPNsense | Complete - flagship |
+| 06 | [DC10 Audit Tampering Investigation](./06-audit-tampering-investigation/) | Alert triage, correlation and attack reconstruction | Wazuh, Windows logs, Wireshark, OPNsense | Complete |
 | 07 | [Digital Forensics Investigation](./07-digital-forensics-investigation/) | Hidden partitions, deleted files and carving | TestDisk, Sleuth Kit | Complete |
 | 08 | [Security Gap Analysis](./08-gap-analysis/) | Windows baseline and credential-policy review | Microsoft Policy Analyzer | Complete |
 | 09 | [Joe Sandbox Submission Methods](./09-malware-sandbox-submission/) | Malware-analysis workflow selection | Joe Sandbox Cloud | Complete |
@@ -42,7 +42,7 @@ A multi-source SOC/DFIR investigation correlating Wazuh alerts, Windows events, 
 | 13 | [SQL Injection Exploitation and Detection](./13-sqli-exploitation-detection/) | SQLi exploitation, database enumeration and log detection | DVWA, MariaDB, Apache logs | Complete |
 | 14 | [Threat Intelligence and Exploit Research](./14-threat-intelligence/) | IoC enrichment, threat hunting and exploit-informed prioritization | CIS feeds, AlienVault OTX, Exploit DB, GHDB | Complete |
 | 15 | [Hyper-V Virtualization and Network Isolation](./15-hyper-v-virtualization-security/) | VM deployment, virtual switching and isolation | Hyper-V, PowerShell | Complete |
-| 16 | [Group Policy Configuration and Validation](./16-group-policy-security/) | OU/GPO configuration, scripts and effective-policy validation | Group Policy, `gpresult`, RSOP | Complete - 10/10 lab |
+| 16 | [Group Policy Configuration and Validation](./16-group-policy-security/) | OU/GPO configuration, scripts and effective-policy validation | Group Policy, `gpresult`, RSOP | Complete |
 | 17 | [Credentialed Vulnerability Scanning](./17-vulnerability-scanning/) | Authenticated vulnerability assessment and CVE/CVSS analysis | Greenbone/GVM, MITRE, NVD | Complete |
 
 
